@@ -23,4 +23,4 @@
 * python
 * Fastapi
 * Django
-* * django-ninja
+ * django-ninja
