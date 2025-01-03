@@ -1,6 +1,6 @@
 # Cloud
 * [Docker](https://www.docker.com)
-* [Swarmpit](https://swarmpit.io/)
+* [Swarmpit](https://swarmpit.io/) - Installazione locale: http://5.154.83.61:888
 
 # Infrastruttura
 ## Database
