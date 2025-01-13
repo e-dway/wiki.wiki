@@ -6,8 +6,8 @@
 ## Database
 * [Postgresql](https://www.postgresql.org/)
 * [Postgis](https://postgis.net/)
-* [Redis](https://redis.com)
-* [DragonflyDb](https://www.dragonflydb.io/)
+* [Redis](https://redis.com) - in dismissione per cambio di licenza
+  * [DragonflyDb](https://www.dragonflydb.io/)
 
 ## Servizi COTS
 * [Keykloak](https://www.keycloak.org/)
