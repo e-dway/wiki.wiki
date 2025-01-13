@@ -21,6 +21,6 @@
 
 ## Librerie Backend
 * python
-* Fastapi
-* Django
-  * django-ninja
+  * Fastapi
+  * Django
+    * django-ninja
