@@ -19,6 +19,12 @@
 * Angular
 * Maplibre
 
+## Librerie App Whitelabel
+* Flutter
+
+## Librerie App Operatore
+* Angular Ionic
+
 ## Librerie Backend
 * python
   * Fastapi
